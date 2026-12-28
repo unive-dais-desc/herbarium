@@ -144,7 +144,7 @@ Developed at DESC – Data-centric Environmental Studies Centre, DAIS, Universit
 
 ## How to cite
 
-Roman, M., Vascon S., Fantinato E., Bicciato A., Lorenzato L., De Riva R., Preo S., Buffa G., Fantinato E. (2026). *Datasets Explorer* (version 1.0.0) [Computer software]. University Ca' Foscari of Venice.
+Roman, M., Vascon S., Bicciato A., Lorenzato L., De Riva R., Preo S., Buffa G., Fantinato E. (2026). *Herbarium* (version 1.0.0) [Computer software]. University Ca' Foscari of Venice.
 
 ## Licence
 
