@@ -129,17 +129,32 @@ The page loads the following resources at run time; each remains subject to its 
 
 The page sets no cookies and uses no analytics. The browser stores only the chosen interface language (`localStorage`).
 
+## Authors
+
+- Marco Roman (https://orcid.org/0000-0003-1289-8236) – concept, software, data curation
+- Sebastiano Vascon (https://orcid.org/0000-0002-7855-1641) – concept, software
+- Alessandro Bicciato (https://orcid.org/0000-0003-4232-3986) - software
+- Leonardo Lorenzato (https://orcid.org/0009-0005-5571-7871) – data curation
+- Riccardo De Riva (https://orcid.org/0009-0007-9669-4359) – data curation
+- Simone Preo – data curation
+- Gabriella Buffa (https://orcid.org/0000-0002-0862-637X) – data curation
+- Edy Fantinato (https://orcid.org/0000-0003-0114-4738) – data curation
+
+Developed at DESC – Data-centric Environmental Studies Centre, DAIS, University Ca' Foscari of Venice.
+
+## How to cite
+
+Roman, M., Vascon S., Fantinato E., Bicciato A., Lorenzato L., De Riva R., Preo S., Buffa G., Fantinato E. (2026). *Datasets Explorer* (version 1.0.0) [Computer software]. University Ca' Foscari of Venice.
+
 ## Licence
 
-© 2026 DAIS – Ca’ Foscari University of Venice
+Copyright © 2026 Università Ca' Foscari Venezia
 
-This project is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). See the `LICENSE` file for the full legal text.
+This software is free software, released under the GNU Affero General Public License, version 3 or (at your option) any later version (`AGPL-3.0-or-later`). It comes without any warranty. See the `LICENSE` file for the full text.
 
 The following are not covered by this licence:
 
-* the DESC and Ca’ Foscari logos;
-* photographs retrieved from iNaturalist, GBIF and Wikimedia Commons, which remain under the licences stated by their authors;
-* third-party libraries and map data, which remain under their own licences.
-
-[!\[CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
+- the DESC and Ca' Foscari logos;
+- the specimen records and the photographs of the collection;
+- photographs from iNaturalist, GBIF and Wikimedia Commons, which remain under the licences stated by their authors;
+- third-party libraries (Leaflet: BSD-2-Clause; Esri Leaflet and Esri Leaflet Vector: Apache-2.0), map data and map services, which remain under their own terms.
